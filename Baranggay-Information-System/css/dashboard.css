@@ -1,0 +1,117 @@
+/* Main body setup */
+body {
+    display: flex;
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif; /* Set a clean, modern font */
+    background-color: #f1f1f1; /* Light background for the content area */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Sidebar styles */
+.sidebar {
+    width: 250px;
+    height: 100%;
+    background-color: #343a40; /* Dark background color */
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center the content horizontally */
+}
+
+.sidebar img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    font-size: 18px;
+    display: block;
+    width: 100%; /* Full width for links */
+    padding: 12px 15px;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-bottom: 10px;
+    border-radius: 5px; /* Rounded corners for links */
+}
+
+.sidebar a:hover {
+    background-color: #495057;
+    color: #f8f9fa;
+}
+
+/* Log Out button styled separately for distinction */
+.sidebar .btn-danger {
+    margin-top: auto;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* Content area styles */
+.content {
+    flex: 1;
+    padding: 40px; /* Spacious layout */
+    background-color: #ffffff;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 20px; /* Padding instead of margin-left */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+    border-radius: 5px;
+}
+
+/* Optional: Add styles for headers and text inside content */
+.content h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.content p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Media Query for smaller screens */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px; /* Smaller sidebar */
+        padding: 15px;
+    }
+
+    .content {
+        padding: 20px; /* Adjust content padding */
+    }
+
+    .sidebar img {
+        width: 100px; /* Adjust logo size */
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar {
+        width: 180px; /* Further reduce sidebar width */
+    }
+
+    .content {
+        padding: 10px; /* Minimal padding for mobile */
+    }
+
+    .sidebar a {
+        font-size: 16px; /* Smaller font size for links */
+    }
+}
